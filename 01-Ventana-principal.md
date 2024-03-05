@@ -7,6 +7,6 @@ La ventana principal de la aplicación se compone de los siguientes elementos:
 1. Barra de herramientas.
 2. Menú general.
 3. Pantalla general.
-4. Menú lateral. Listado Trigger/Variables.
-5. Menú lateral. Listado Eventos.
+4. Menú lateral. Listado Eventos.
+5. Menú lateral. Listado Trigger/Variables.
 6. Barra de estados.
