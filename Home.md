@@ -23,11 +23,12 @@ El mapa se divide en secciones. Cada sección será el conjunto de losetas a mos
 
 ### Eventos
 Los eventos son los elementos narrativos básicos de DunApp. El evento más básico es una ventana de texto que brinda información a los jugadores, pero la mayoría de los eventos alteran el estado del juego de alguna manera. Por ejemplo,  permiten quitar un token o loseta, cambiar el objetivo o revelar nuevas secciones del mapa. 
-		○ Eventos globales. Se podrán lanzar desde cualquier punto de la app.
-		○ Eventos no-globales. Asociados a una sección, se ejecutarán cuando se active la misma.
+Hay dos tipos de eventos:
+* Eventos globales. Se podrán lanzar desde cualquier punto de la app.
+* Eventos no-globales. Asociados a una sección, se ejecutarán cuando se active la misma.
 
 ### Entidades
-Las entidades del mapa son todo lo que pertenece a un mapa de misión pero que no es una loseta. Pueden ser puertas dobles, puertas simples, secciones resaltadas o puntos de despliegue 
+Las entidades del mapa son todo lo que pertenece a un mapa de misión pero que no es una loseta. Pueden ser puertas dobles, puertas simples, secciones resaltadas o puntos de despliegue.
 
 ### Triggers
 Disparadores / variables. Se pueden utilizar para disparar eventos. Por ejemplo. Se puede definir un trigger 'palancas activas' y que cuando llegue a 3 provocar un evento de apertura de puerta.
