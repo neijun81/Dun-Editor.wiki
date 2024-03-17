@@ -1,4 +1,5 @@
 En el menú lateral Izquierdo, se podrán ver los eventos y triggers de la misión.
+
 ![image](https://github.com/neijun81/Dun-Editor/assets/127298284/81b76d92-dee9-48a5-8568-f97fa1cef892)
 
 1. En la parte superior se indica si se muestran los eventos y triggers de una sección concreta (la seleccionada) o los globales
