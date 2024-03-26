@@ -28,3 +28,19 @@ En esta sección, se puede cambiar el comportamiento del jugador oscuro artifici
 - Contador de logros. Activa desactiva el contador de logros en el escenario.
 - Ladrón desactivado. No se añadirá al mazo de obstáculo. No se añadirán las cartas de ladrón al mazo de obstáculos.
 - Refuerzos desactivado. No se añadirá al mazo de poder. No se añadirán las cartas de refuerzo al mazo de poder.
+
+# 3. Evento Inicial. 
+Este evento se ejecutará al inicio de la misión. Permite por ejemplo, realizar el despliegue de enemigos al inicio de la misión.
+
+# 4. Evento Salida. 
+Este evento se utiliza para cuando se utiliza el botón de salir de la misión. Por lo general será un evento que ofrezca las opciones de Éxito y Fracaso con sus correspondientes eventos.
+
+# 5. Enemigos. 
+En esta sección se eligen las opciones de los enemigos del escenario. 
+Se seleccionará la facción principal, la información del líder, el coste del mismo si aplica.
+Además se ofrecen las siguientes opciones:
+* Criatura errante fija. Si se selecciona, siempre se desplegará cuando toque una carta de criatura errante del mazo de encuentros.
+
+# 6. Enemigos baneados. 
+Se pueden seleccionar aquellos enemigos que no se quieren utilizar en una misión. Esto provocará el recalculo de encuentros en los que aparezcan dichas criaturas.
+ 
